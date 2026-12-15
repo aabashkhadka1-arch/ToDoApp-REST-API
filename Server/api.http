@@ -1,0 +1,32 @@
+
+### CREATE TASK
+POST http://localhost:5001/api/tasks
+Content-Type: application/json
+
+{
+    "title": "Study REST API",
+    "description": "Practice API development",
+    "isCompleted": false
+}
+
+### READ ALL TASKS
+GET http://localhost:5001/api/tasks
+
+### READ COMPLETED TASKS
+GET http://localhost:5001/api/tasks?completed=true
+
+### READ INDIVIDUAL TASK
+GET http://localhost:5001/api/tasks/PASTE_ID_HERE
+
+### UPDATE TASK
+PUT http://localhost:5001/api/tasks/PASTE_ID_HERE
+Content-Type: application/json
+
+{
+    "title": "Study Updated REST API",
+    "description": "Practice updated API",
+    "isCompleted": true
+}
+
+### DELETE TASK
+DELETE http://localhost:5001/api/tasks/PASTE_ID_HERE
